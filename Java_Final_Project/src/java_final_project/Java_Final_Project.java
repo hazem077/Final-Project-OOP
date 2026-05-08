@@ -9,7 +9,7 @@ public class Java_Final_Project {
 
   //This is an Airport full system
     public static void main(String[] args) {
-        System.out.println("hi");
+      
     }
     
 }
