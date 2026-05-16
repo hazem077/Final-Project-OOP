@@ -3,15 +3,13 @@ package java_final_project;
 
 public abstract class Person {
     private String first_name;
-    private String middle_name;
     private String last_name;
     private String nationality;
     private int national_id;
     private int year_of_birth;
 
-    public Person(String first_name, String middle_name, String last_name, String nationality, int national_id, int year_of_birth) {
+    public Person(String first_name,String last_name, String nationality, int national_id, int year_of_birth) {
         this.first_name = first_name;
-        this.middle_name = middle_name;
         this.last_name = last_name;
         this.nationality = nationality;
         setNational_id(national_id);
@@ -24,14 +22,6 @@ public abstract class Person {
 
     public void setFirst_name(String first_name) {
         this.first_name = first_name;
-    }
-
-    public String getMiddle_name() {
-        return middle_name;
-    }
-
-    public void setMiddle_name(String middle_name) {
-        this.middle_name = middle_name;
     }
 
     public String getLast_name() {
@@ -57,8 +47,10 @@ public abstract class Person {
     public void setNational_id(int national_id) {
         if (national_id>0)
         this.national_id = national_id;
-        else
-            System.out.println("Invalid");
+        else{
+            System.out.println("Invalid national id!");
+            this.national_id=0;
+        }
     }
 
     public int getYear_of_birth() {
@@ -69,7 +61,7 @@ public abstract class Person {
         if (year_of_birth>0)
         this.year_of_birth = year_of_birth;
         else
-            System.out.println("Invalid");
+            System.out.println("Invalid year of birth!");
     }
     
     
