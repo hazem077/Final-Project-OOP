@@ -1,17 +1,10 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
- */
 package java_final_project;
 
-/**
- *
- * @author Dell
- */
-public class Manger extends Employee{
-    private double bonus;
 
-    public Manger(double bonus, double salary, int id, String first_name, String last_name, String nationality, int national_id, int year_of_birth) {
+public class Manager extends Employee{
+    private double bonus; // المدير يدي بوونص للموظفين
+
+    public Manager(double bonus, double salary, int id, String first_name, String last_name, String nationality, int national_id, int year_of_birth) {
         super(salary, id, first_name, last_name, nationality, national_id, year_of_birth);
         this.bonus = bonus;
     }
